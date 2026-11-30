@@ -110,55 +110,55 @@ Makes agents safe to run: guardrails against prompt injection and over-reach, ev
 
 ### Week 11
 
-To be designed.
+Introduces DevOps and DevSecOps culture, then automates testing and delivery with GitHub Actions, deploying Terraform to AWS through OIDC instead of stored keys.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 4.1 | | |
-| 4.2 | | |
-| 4.3 | | |
+| 4.1 | Introduction to DevOps and DevSecOps | Traces the path from the SDLC and Agile to DevOps and DevSecOps, covering shift-left security, trunk-based development, branch protection and the DORA metrics. |
+| 4.2 | Continuous Integration with GitHub Actions | Builds GitHub Actions workflows (triggers, jobs, runners, matrices, caching and artifacts) that lint, test and validate code and Terraform on every pull request. |
+| 4.3 | Continuous Delivery to AWS | Deploys Terraform from GitHub Actions using OIDC roles instead of access keys, with plan on pull request, apply on merge, GitHub Environments, approval gates and reusable workflows. |
 
 ### Week 12
 
-To be designed.
+Packages applications as containers, then secures the software supply chain by scanning code, dependencies, secrets, Terraform and images inside the pipeline.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 4.4 | | |
-| 4.5 | | |
-| 4.6 | | |
+| 4.4 | Containers with Docker | Builds and runs container images with Dockerfiles, multi-stage builds and Docker Compose, and builds and pushes them to Amazon ECR from GitHub Actions. |
+| 4.5 | Code, Dependency and Secret Scanning | Adds static analysis with CodeQL, dependency scanning with Snyk and Dependabot, and secret scanning to the pipeline, and decides which findings should fail a build. |
+| 4.6 | Infrastructure and Container Security | Scans Terraform for misconfigurations with Checkov and container images with Trivy and ECR scanning, then generates SBOMs and signs images to secure the supply chain. |
 
 ### Week 13
 
-To be designed.
+Protects running workloads on AWS: guardrails as policy as code, web application firewalls, and detecting and responding to threats across the account.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 4.7 | | |
-| 4.8 | | |
-| 4.9 | | |
+| 4.7 | Policy as Code and Compliance | Enforces organisational rules by testing Terraform plans with OPA and Conftest in the pipeline, and checks deployed resources for compliance with AWS Config rules. |
+| 4.8 | Protecting Applications with AWS WAF | Shields an ALB or CloudFront distribution with AWS WAF managed rules, rate limiting and custom rules, written in Terraform, with an overview of AWS Shield for DDoS. |
+| 4.9 | Threat Detection and Security Posture | Maps AWS security services to prevention, detection and governance, then enables GuardDuty, Inspector and Security Hub and routes their findings through EventBridge. |
 
 ### Week 14
 
-To be designed.
+Brings AI into delivery and operations, using AI to review changes and triage security findings, then closes the module with a team DevSecOps project.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 4.10 | | |
-| 4.11 | | |
-| 4.12 | | |
+| 4.10 | AI in the Delivery Pipeline | Runs AI agents inside GitHub Actions to review pull requests, summarise Terraform plans and explain scan findings, with guardrails so AI suggests but humans approve. |
+| 4.11 | Introduction to AIOps | Explains AIOps (noise reduction, event correlation, anomaly detection) and builds an automated responder that triages Security Hub findings and failed pipeline runs with Bedrock and remediates low-risk issues through EventBridge and Lambda. |
+| 4.12 | DevSecOps Project | Teams take an earlier project, such as their Module 3 agent, through a secure pipeline: tests, scans, a signed image in ECR and an OIDC deploy to Lambda with Terraform behind approval gates. |
 
 ## Module 5 - Orchestration and Platform Engineering (4 weeks)
 
 ### Week 15
 
-Packages applications as containers, runs them on ECS Fargate, and introduces the Kubernetes model the rest of the module builds on.
+Runs the containers built in Module 4 on ECS Fargate, then introduces the Kubernetes model and workloads the rest of the module builds on.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 5.1 | Containers with Docker | Builds and runs container images with Dockerfiles, multi-stage builds and Docker Compose, and pushes them to Amazon ECR. |
-| 5.2 | Container Orchestration with ECS | Runs containers on ECS Fargate with Terraform (clusters, task definitions, services behind an ALB) and injects secrets from Secrets Manager and Parameter Store. |
-| 5.3 | Kubernetes Fundamentals | Introduces Kubernetes architecture, pods, ReplicaSets, deployments and namespaces, working with kubectl on a local kind cluster. |
+| 5.1 | Container Orchestration with ECS | Runs containers on ECS Fargate with Terraform (clusters, task definitions, services behind an ALB) and injects secrets from Secrets Manager and Parameter Store. |
+| 5.2 | Kubernetes Fundamentals | Introduces Kubernetes architecture, pods, ReplicaSets, deployments and namespaces, working with kubectl on a local kind cluster. |
+| 5.3 | Kubernetes Workloads and Troubleshooting | Runs Jobs, CronJobs, DaemonSets and StatefulSets, keeps pods healthy with liveness and readiness probes and rolling updates, and debugs failing pods with kubectl logs, describe and exec. |
 
 ### Week 16
 
