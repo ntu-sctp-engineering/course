@@ -1,5 +1,15 @@
 # Platform Engineering Course Outline
 
+| Module | Name | Weeks |
+| ------ | ---- | ----- |
+| 1 | Cloud Computing Foundations | 1-2 |
+| 2 | Cloud Architecture and IaC | 3-6 |
+| 3 | Agentic Workflows | 7-10 |
+| 4 | DevSecOps and AI Ops | 11-14 |
+| 5 | Orchestration and Platform Engineering | 15-18 |
+| 6 | Site Reliability Engineering | 19-22 |
+| 7 | Capstone | 23-24 |
+
 ## Module 1 - Cloud Computing Foundations (2 weeks)
 
 ### Week 1
