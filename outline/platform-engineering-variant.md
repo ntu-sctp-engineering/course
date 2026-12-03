@@ -1,6 +1,6 @@
 # Platform Engineering Course Outline (Variant)
 
-> Exploratory variant of [`platform-engineering.md`](platform-engineering.md) with longer middle modules (2, 6, 6, 6 and 2 weeks). Not an agreed plan: no decision records back it.
+> Exploratory variant of [`platform-engineering.md`](platform-engineering.md) with longer middle modules (2, 6, 6, 6 and 2 weeks), Site Reliability Engineering taught with containers in Module 4, and Solutions Architecture in Module 5. Not an agreed plan: no decision records back it.
 
 ## Overview
 
@@ -9,11 +9,11 @@
 | 1 | Cloud Computing Foundations | 2 | 4 | 2 |
 | 2 | Building Cloud Infrastructure with AI | 6 | 12 | 6 |
 | 3 | DevSecOps, CI/CD and AI Operations | 6 | 12 | 6 |
-| 4 | Container Orchestration and Platform Engineering | 6 | 12 | 6 |
-| 5 | Site Reliability Engineering and Capstone | 2 | 4 | 2 |
+| 4 | Container Orchestration and Site Reliability Engineering | 6 | 12 | 6 |
+| 5 | Solutions Architecture and Capstone | 2 | 4 | 2 |
 | | **Total** | **22** | **44** | **22** |
 
-Each week has two taught lessons followed by a coaching session. Coaching sessions are hands-on group work: teams collaborate through Git (branches, pull requests and reviews) and build the module assignment step by step. Teams scope their capstone at the end of Module 4 and build it on the platform from that module; Module 5's coaching sessions are the capstone review and presentation.
+Each week has two taught lessons followed by a coaching session. Coaching sessions are hands-on group work: teams collaborate through Git (branches, pull requests and reviews) and build the module assignment step by step. Teams scope their capstone at the end of Module 4 and build it on the services from that module; Module 5's coaching sessions are the capstone review and presentation.
 
 ## Module 1 - Cloud Computing Foundations (2 weeks)
 
@@ -161,7 +161,7 @@ Brings AI into delivery and operations, using AI to review changes and triage fi
 | 3.17 | Introduction to AI Operations | Explains AIOps (noise reduction, event correlation, anomaly detection), uses CloudWatch anomaly detection, and builds a responder that triages Security Hub findings, alarms and failed pipeline runs with Bedrock, reading logs and runbooks through MCP and remediating low-risk issues through EventBridge and Lambda. |
 | 3.18 | Coaching: Module 3 Assignment | Groups finish and demonstrate a secure, monitored pipeline for their application: tests, scans, a signed image, policy checks, AI review, alarms and an OIDC deploy behind approval gates. |
 
-## Module 4 - Container Orchestration and Platform Engineering (6 weeks)
+## Module 4 - Container Orchestration and Site Reliability Engineering (6 weeks)
 
 ### Week 15
 
@@ -200,47 +200,47 @@ Deploys workloads the GitOps way and prepares clusters to be shared safely by ma
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
 | 4.10 | GitOps | Contrasts push and pull deployments and uses Argo CD to sync applications from Git, with sync policies, rollbacks and Helm sources. |
-| 4.11 | Scaling and Multi-Tenancy | Sets resource requests and limits, scales pods with the Horizontal Pod Autoscaler and nodes with Karpenter, and isolates teams with namespaces, RBAC, quotas and network policies. |
-| 4.12 | Coaching: GitOps Delivery | Groups move their deployments to Argo CD so every change ships through Git, and set up autoscaling and team isolation on their cluster. |
+| 4.11 | Scaling and Multi-Tenancy | Sets resource requests and limits, scales pods with the Horizontal Pod Autoscaler and nodes with Karpenter, isolates teams with namespaces, RBAC, quotas and network policies, and enforces cluster rules with Kyverno admission policies. |
+| 4.12 | Coaching: GitOps Delivery | Groups move their deployments to Argo CD so every change ships through Git, and set up autoscaling, team isolation and policies on their cluster. |
 
 ### Week 19
 
-Builds a Kubernetes observability stack for metrics, logs and traces, so the platform ships with observability built in.
+Introduces SRE and the language of reliability, then measures it with metrics, dashboards and alerts on what users feel.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 4.13 | Metrics and Dashboards | Installs Prometheus and Grafana on EKS with Helm, scrapes workloads, writes PromQL queries and builds dashboards. |
-| 4.14 | Logging and Distributed Tracing | Collects and queries container logs with Grafana Loki, and instruments a service with OpenTelemetry to follow requests across services in Grafana Tempo. |
-| 4.15 | Coaching: Platform Observability | Groups add metrics, logs, traces and dashboards for the workloads on their cluster, delivered through GitOps. |
+| 4.13 | Introduction to Site Reliability Engineering | Covers SRE principles, toil, SLIs, SLOs, SLAs and error budgets, and has teams define SLOs for a service they built earlier. |
+| 4.14 | Metrics, Dashboards and Alerting | Installs Prometheus and Grafana on EKS with Helm, writes PromQL queries and dashboards, and turns SLOs into burn-rate alerts routed with Alertmanager, alerting on symptoms rather than causes. |
+| 4.15 | Coaching: SLOs and Alerting | Groups set SLOs for their services and add dashboards and burn-rate alerts, delivered through GitOps. |
 
 ### Week 20
 
-Turns the module's tools into a platform: platform-as-a-product thinking, a developer portal with golden paths, and self-service infrastructure with guardrails. Teams then scope their capstone.
+Follows requests through logs and traces, runs incidents and postmortems, then closes the module and scopes the capstone.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 4.16 | Internal Developer Platforms | Explains platform engineering, platform as a product, golden paths and team topologies, and sets up Backstage with a software catalog and a template that scaffolds a new service. |
-| 4.17 | Self-Service Infrastructure and Guardrails | Lets developers request cloud resources through Kubernetes with Crossplane, and enforces platform rules with Kyverno admission policies. |
-| 4.18 | Coaching: Module 4 Assignment and Capstone Kickoff | Groups demonstrate a small internal platform (a golden-path template that ships an observable service to EKS through GitOps within policy guardrails), then scope their capstone project and plan the work. |
+| 4.16 | Logging and Distributed Tracing | Collects and queries container logs with Grafana Loki, and instruments a service with OpenTelemetry to follow requests across services in Grafana Tempo. |
+| 4.17 | Incident Management and Postmortems | Runs incidents with on-call rotations, incident roles, runbooks and status updates, then writes blameless postmortems. |
+| 4.18 | Coaching: Module 4 Assignment and Capstone Kickoff | Groups demonstrate a reliable service on EKS (GitOps delivery, SLOs, alerts, logs, traces and a runbook), run a mock incident with a postmortem, then scope their capstone project. |
 
-## Module 5 - Site Reliability Engineering and Capstone (2 weeks)
+## Module 5 - Solutions Architecture and Capstone (2 weeks)
 
 ### Week 21
 
-Introduces SRE and the language of reliability, alerting on what users feel and responding when things fail, then reviews each team's capstone.
+Steps back from individual tools to design whole systems: turning requirements into architecture, then scaling it across accounts and networks. Teams review their capstone design with instructors.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 5.1 | Introduction to Site Reliability Engineering | Covers SRE principles, toil, SLIs, SLOs, SLAs and error budgets, then writes burn-rate alerts from SLOs and routes them with Alertmanager, alerting on symptoms rather than causes. |
-| 5.2 | Incident Management and Postmortems | Runs incidents with on-call rotations, incident roles, runbooks and status updates, then writes blameless postmortems. |
-| 5.3 | Capstone Project Review and Consultation | Groups review their capstone with instructors, set SLOs and alerts for their services, run a mock incident, and agree what to finish before the presentation. |
+| 5.1 | Solutions Architecture Fundamentals | Explains the solutions architect role, gathers functional and non-functional requirements, weighs cost, security, performance and reliability trade-offs with the Well-Architected pillars, and records choices in C4 diagrams and architecture decision records. |
+| 5.2 | Multi-Account and Hybrid Architecture | Designs an AWS Organizations landing zone with Control Tower and service control policies, and connects VPCs and on-premise networks with Transit Gateway, Site-to-Site VPN and Direct Connect. |
+| 5.3 | Capstone Project Review and Consultation | Groups present their capstone architecture and decision records to instructors, get feedback on trade-offs, and agree what to finish before the presentation. |
 
 ### Week 22
 
-Tests resilience and recovery, checks systems against a production readiness review, and closes the course with capstone presentations.
+Designs for failure and recovery, checks systems against a production readiness and architecture review, and closes the course with capstone presentations.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 5.4 | Resilience and Disaster Recovery | Runs chaos experiments with AWS Fault Injection Service and load tests with k6 against SLOs, backs up clusters and data with Velero and AWS Backup, and runs a restore drill against RTO and RPO targets. |
-| 5.5 | Production Readiness | Reviews a system against a production readiness checklist (Day 0, 1 and 2 operations, architecture decision records, tool choices) before it goes live. |
-| 5.6 | Capstone Project Presentation | Groups present and demonstrate their capstone project, covering architecture, delivery pipeline, platform, reliability and lessons learned. |
+| 5.4 | Resilience and Disaster Recovery | Compares backup-and-restore, pilot light, warm standby and multi-region active-active strategies, tests them with AWS Fault Injection Service and k6 load tests, and runs a Velero and AWS Backup restore drill against RTO and RPO targets. |
+| 5.5 | Production Readiness and Architecture Review | Reviews a system with the AWS Well-Architected Tool and a production readiness checklist (Day 0, 1 and 2 operations), and presents architecture and cost trade-offs to stakeholders. |
+| 5.6 | Capstone Project Presentation | Groups present and demonstrate their capstone project, covering architecture, delivery pipeline, reliability, cost and lessons learned. |
