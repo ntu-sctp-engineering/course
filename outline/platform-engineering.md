@@ -2,8 +2,8 @@
 
 ## Overview
 
-| Module | Name | Weeks | Lessons | Coaching Sessions |
-| ------ | ---- | ----- | ------- | ----------------- |
+| Module | Name | Weeks | Lessons | Coaching |
+| ------ | ---- | ----- | ------- | -------- |
 | 1 | Cloud Computing Foundations | 2 | 4 | 2 |
 | 2 | Building Cloud Infrastructure with AI | 5 | 10 | 5 |
 | 3 | DevSecOps and AI Operations | 5 | 10 | 5 |
