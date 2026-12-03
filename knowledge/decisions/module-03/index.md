@@ -1,6 +1,6 @@
 # Module 3 decisions
 
-DevOps, DevSecOps, and AI Operations, weeks 8-12.
+DevSecOps, CI/CD and AI Operations, weeks 8-12.
 
 # Current
 

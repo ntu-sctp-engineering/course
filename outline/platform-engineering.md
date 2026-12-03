@@ -6,7 +6,7 @@
 | ------ | ---- | ----- | ------- | -------- |
 | 1 | Cloud Computing Foundations | 2 | 4 | 2 |
 | 2 | Building Cloud Infrastructure with AI | 5 | 10 | 5 |
-| 3 | DevOps, DevSecOps, and AI Operations | 5 | 10 | 5 |
+| 3 | DevSecOps, CI/CD and AI Operations | 5 | 10 | 5 |
 | 4 | Container Orchestration and Platform Engineering | 5 | 10 | 5 |
 | 5 | Site Reliability Engineering and Capstone | 5 | 10 | 5 |
 | | **Total** | **22** | **44** | **22** |
@@ -87,7 +87,7 @@ Builds AI agents from scratch and makes them safe to run, then closes the module
 | 2.14 | Agent Guardrails and Evaluation | Defends against prompt injection and over-reach with least-privilege tools, Bedrock Guardrails and human approval, and checks agent quality with simple evaluation sets and tracing. |
 | 2.15 | Coaching: Module 2 Assignment | Groups deploy an agent that automates a platform task (such as reviewing Terraform plans or answering runbook questions) on Lambda with Terraform, and present a cost and architecture review. |
 
-## Module 3 - DevOps, DevSecOps, and AI Operations (5 weeks)
+## Module 3 - DevSecOps, CI/CD and AI Operations (5 weeks)
 
 ### Week 8
 

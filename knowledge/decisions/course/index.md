@@ -8,7 +8,7 @@ Decisions that affect more than one module.
 * [Weekly coaching sessions](weekly-coaching-sessions.md) - The third lesson of every week is a numbered coaching session for hands-on group work.
 * [Tool-neutral lesson titles](tool-neutral-lesson-titles.md) - Lesson titles never name a vendor or tool; tool names belong in the lesson summary.
 * [Outline format](outline-format.md) - Outlines are Markdown tables: an overview table, then a heading, summary and table per week.
-* [Module 3 name](module-3-name.md) - Module 3 is "DevOps, DevSecOps, and AI Operations".
+* [Module 3 named DevSecOps, CI/CD and AI Operations](module-3-devsecops-cicd-name.md) - Module 3 is "DevSecOps, CI/CD and AI Operations".
 * [Drop ECS for EKS](drop-ecs-for-eks.md) - The course teaches Kubernetes on EKS and does not teach ECS.
 * [No guest speaker sessions](no-guest-speakers.md) - The course has no scheduled guest speaker session.
 * [Terraform for Infrastructure as Code](terraform-for-iac.md) - Terraform is the only Infrastructure as Code tool taught, introduced early so later infrastructure is built as code.
@@ -24,3 +24,4 @@ Decisions that affect more than one module.
 
 * [Seven modules over 24 weeks](seven-module-structure.md) - The first plan: seven modules over 24 weeks with three lessons a week.
 * [Guest speaker in the capstone](guest-speaker-in-capstone.md) - Unit 7.3 of the seven-module plan was a guest speaker session.
+* [Module 3 named DevOps, DevSecOps, and AI Operations](module-3-name.md) - Module 3 was "DevOps, DevSecOps, and AI Operations".
