@@ -10,7 +10,7 @@ The existing **Cloud Engineering** course is being revamped into a new **Platfor
 
 * `README.md` - repo readme
 * `outline/` - course outlines, one Markdown file per course
-  * `platform-engineering.md` - the new Platform Engineering outline (7 modules, 3 lessons a week, a heading, summary and table per week)
+  * `platform-engineering.md` - the new Platform Engineering outline (5 modules over 22 weeks, 3 lessons a week with the 3rd a coaching session, a heading, summary and table per week)
   * `cloud-engineering.md` - the current Cloud Engineering outline (3 modules, tables per module; source: "CE Cohort 12" tab of Google Sheet `1l0Kjis-lhFnDtFRzYnCA-qzrCbHY0QnmpTcE60kdnr4`)
 * `MEMORY.md` - running log of decisions and context; read it at the start of a session
 
@@ -23,7 +23,7 @@ The existing **Cloud Engineering** course is being revamped into a new **Platfor
 
 Use a `#` title, then a `## Module N - Name (X weeks)` heading per module.
 
-* **Platform Engineering** splits each module into weeks: a `### Week N` heading per week (weeks numbered continuously 1-24 across the course), a one or two sentence summary of that week's lessons, then a `Unit | Lesson | Summary` table for that week's three lessons. Weeks not yet designed say "To be designed."
+* **Platform Engineering** splits each module into weeks: a `### Week N` heading per week (weeks numbered continuously 1-22 across the course), a one or two sentence summary of that week's lessons, then a `Unit | Lesson | Summary` table for that week's three lessons. The 3rd lesson of every week is a coaching session (hands-on group work on Git collaboration and the module assignment; the capstone in Module 5), with a numbered unit like any lesson and a title starting `Coaching:` except the capstone review and presentation. Lesson titles must be vendor- and tool-neutral ("Infrastructure as Code", not "Infrastructure as Code with Terraform"); tool names belong in the Summary column.
 * **Cloud Engineering** keeps one `Week | Unit | Lesson | Summary` table per module, with weeks restarting at 1 in each module. Coaching sessions use `CO` in the Unit column. Its Summary column is one short sentence per unit from the "Shared with Students" Google Drive folder (`1_i1UjJpbAXIbDtyjQcRlVGv45mnbDmgr`); blank where no material exists.
 
 The Summary column is one short sentence on what the lesson teaches.
