@@ -23,7 +23,7 @@ The course has five modules over 22 weeks:
 | ------ | ---- | ----- |
 | 1 | Cloud Computing Foundations | 1-2 |
 | 2 | Building Cloud Infrastructure with AI | 3-7 |
-| 3 | DevOps, DevSecOps, and AI Operations | 8-12 |
+| 3 | DevSecOps, CI/CD and AI Operations | 8-12 |
 | 4 | Container Orchestration and Platform Engineering | 13-17 |
 | 5 | Site Reliability Engineering and Capstone | 18-22 |
 

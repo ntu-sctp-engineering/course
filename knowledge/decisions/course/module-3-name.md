@@ -1,8 +1,9 @@
 ---
 type: Decision
-title: "Module 3 name"
-description: "Module 3 is \"DevOps, DevSecOps, and AI Operations\"."
-status: stable
+title: "Module 3 named DevOps, DevSecOps, and AI Operations"
+description: "Module 3 was \"DevOps, DevSecOps, and AI Operations\"."
+status: deprecated
+superseded_by: module-3-devsecops-cicd-name.md
 tags: [naming, modules]
 sources:
   - { id: pr-18, resource: https://github.com/ntu-sctp-engineering/course/pull/18 }
@@ -20,4 +21,4 @@ Module 3 is named "DevOps, DevSecOps, and AI Operations".
 
 # Consequences
 
-- The overview table and module heading use this name.
+Superseded on 2026-12-03 by [Module 3 named DevSecOps, CI/CD and AI Operations](module-3-devsecops-cicd-name.md).
