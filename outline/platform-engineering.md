@@ -1,12 +1,15 @@
 # Platform Engineering Course Outline
 
-| Module | Name | Weeks |
-| ------ | ---- | ----- |
-| 1 | Cloud Computing Foundations | 1-2 |
-| 2 | Building Cloud Infrastructure with AI | 3-7 |
-| 3 | DevSecOps and AI Operations | 8-12 |
-| 4 | Container Orchestration and Platform Engineering | 13-17 |
-| 5 | Site Reliability Engineering and Capstone | 18-22 |
+## Overview
+
+| Module | Name | Weeks | Lessons | Coaching Sessions |
+| ------ | ---- | ----- | ------- | ----------------- |
+| 1 | Cloud Computing Foundations | 2 | 4 | 2 |
+| 2 | Building Cloud Infrastructure with AI | 5 | 10 | 5 |
+| 3 | DevSecOps and AI Operations | 5 | 10 | 5 |
+| 4 | Container Orchestration and Platform Engineering | 5 | 10 | 5 |
+| 5 | Site Reliability Engineering and Capstone | 5 | 10 | 5 |
+| | **Total** | **22** | **44** | **22** |
 
 Each week has two taught lessons followed by a coaching session. Coaching sessions are hands-on group work: teams collaborate through Git (branches, pull requests and reviews) and build the module assignment step by step. In Module 5 the coaching sessions carry the capstone project.
 
