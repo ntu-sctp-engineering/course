@@ -2,7 +2,8 @@
 type: Decision
 title: "Condense the agentic lessons"
 description: "LLMs and prompting are one lesson, agents include light RAG and workflow patterns, and guardrails include light evals."
-status: stable
+status: deprecated
+superseded_by: split-retrieval-from-agents.md
 tags: [ai, agents]
 sources:
   - { id: pr-16, resource: https://github.com/ntu-sctp-engineering/course/pull/16 }

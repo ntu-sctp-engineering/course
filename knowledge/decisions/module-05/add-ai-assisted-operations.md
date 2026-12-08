@@ -2,7 +2,8 @@
 type: Decision
 title: "Add AI-assisted operations"
 description: "A new lesson (5.13) applies AI to day-to-day operations."
-status: stable
+status: deprecated
+superseded_by: ../module-03/ai-operations-lesson.md
 tags: [ai, aiops, observability]
 sources:
   - { id: pr-16, resource: https://github.com/ntu-sctp-engineering/course/pull/16 }

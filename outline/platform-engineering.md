@@ -5,13 +5,13 @@
 | Module | Name | Weeks | Lessons | Coaching |
 | ------ | ---- | ----- | ------- | -------- |
 | 1 | Cloud Computing Foundations | 2 | 4 | 2 |
-| 2 | Building Cloud Infrastructure with AI | 5 | 10 | 5 |
-| 3 | DevSecOps, CI/CD and AI Operations | 5 | 10 | 5 |
-| 4 | Container Orchestration and Platform Engineering | 5 | 10 | 5 |
-| 5 | Site Reliability Engineering and Capstone | 5 | 10 | 5 |
+| 2 | Building Cloud Infrastructure with AI | 6 | 12 | 6 |
+| 3 | DevSecOps, CI/CD and AI Operations | 6 | 12 | 6 |
+| 4 | Container Orchestration and Platform Engineering | 6 | 12 | 6 |
+| 5 | Solutions Architecture and Capstone Project | 2 | 4 | 2 |
 | | **Total** | **22** | **44** | **22** |
 
-Each week has two taught lessons followed by a coaching session. Coaching sessions are hands-on group work: teams collaborate through Git (branches, pull requests and reviews) and build the module assignment step by step. In Module 5 the coaching sessions carry the capstone project.
+Each week has two taught lessons followed by a coaching session. Coaching sessions are hands-on group work: teams collaborate through Git (branches, pull requests and reviews) and build the module assignment step by step. In Module 5 the coaching sessions carry the capstone project review and presentation.
 
 ## Module 1 - Cloud Computing Foundations (2 weeks)
 
@@ -35,7 +35,7 @@ Moves into AWS: securing accounts with IAM and least privilege, then designing a
 | 1.5 | Cloud Networking and Compute | Designs a VPC with public and private subnets, route tables, gateways, security groups and NACLs, then launches EC2 instances (AMIs, key pairs, user data, EBS) into it. |
 | 1.6 | Coaching: Module 1 Assignment | Groups deploy a web server into their own VPC with least-privilege IAM access, and document the architecture and decisions in their team repository. |
 
-## Module 2 - Building Cloud Infrastructure with AI (5 weeks)
+## Module 2 - Building Cloud Infrastructure with AI (6 weeks)
 
 ### Week 3
 
@@ -43,7 +43,7 @@ Starts designing for resilience and cost, then introduces Infrastructure as Code
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 2.1 | Cloud Architecture and Resilience | Applies the AWS Well-Architected Framework, high availability and disaster recovery basics (multi-AZ, RTO and RPO) and AWS pricing, budgets and cost-aware tagging. |
+| 2.1 | Cloud Architecture and Resilience | Applies the AWS Well-Architected Framework, high availability and disaster recovery basics (multi-AZ, RTO and RPO) and AWS pricing basics and cost-aware tagging. |
 | 2.2 | Infrastructure as Code | Introduces Infrastructure as Code with Terraform: the init, plan, apply and destroy workflow, variables, outputs, state, and remote S3 backends with locking for team work. |
 | 2.3 | Coaching: Infrastructure as Code in Teams | Groups rebuild their Module 1 VPC and web server in Terraform in a shared repository, with remote state and plans reviewed on every pull request. |
 
@@ -79,17 +79,27 @@ Goes serverless and event-driven, then connects AI agents to real tools and data
 
 ### Week 7
 
-Builds AI agents from scratch and makes them safe to run, then closes the module by deploying a team agent on AWS.
+Builds AI agents from scratch and grounds them in the team's own knowledge with retrieval.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 2.13 | Building AI Agents | Builds an agent in Python on Amazon Bedrock with an agent SDK (the agent loop, tools, memory), adds retrieval over runbooks with Bedrock Knowledge Bases, and compares workflow patterns with human-in-the-loop steps. |
-| 2.14 | Agent Guardrails and Evaluation | Defends against prompt injection and over-reach with least-privilege tools, Bedrock Guardrails and human approval, and checks agent quality with simple evaluation sets and tracing. |
-| 2.15 | Coaching: Module 2 Assignment | Groups deploy an agent that automates a platform task (such as reviewing Terraform plans or answering runbook questions) on Lambda with Terraform, and present a cost and architecture review. |
-
-## Module 3 - DevSecOps, CI/CD and AI Operations (5 weeks)
+| 2.13 | Building AI Agents | Builds an agent in Python on Amazon Bedrock with an agent SDK (the agent loop, tools, memory), and compares workflow patterns such as chaining, routing and orchestrator-workers with human-in-the-loop steps. |
+| 2.14 | Retrieval-Augmented Generation | Grounds agents in team knowledge by chunking and embedding runbooks and docs into a vector store with Bedrock Knowledge Bases, and checks that answers are retrieved and cited correctly. |
+| 2.15 | Coaching: Building the Team Agent | Groups build their team agent, giving it tools from their serverless API and retrieval over their own runbooks and architecture notes. |
 
 ### Week 8
+
+Makes agents safe to run and keeps cloud and model spend under control, then closes the module by deploying a team agent on AWS.
+
+| Unit | Lesson | Summary |
+| ---- | ------ | ------- |
+| 2.16 | Agent Guardrails and Evaluation | Defends against prompt injection and over-reach with least-privilege tools, Bedrock Guardrails and human approval, and checks agent quality with simple evaluation sets and tracing. |
+| 2.17 | Cloud Cost Management | Applies FinOps practices: tracking spend with Cost Explorer, budgets and anomaly alerts, rightsizing and savings plans, estimating Terraform changes with Infracost on pull requests, and keeping model token costs in check. |
+| 2.18 | Coaching: Module 2 Assignment | Groups deploy an agent that automates a platform task (such as reviewing Terraform plans or answering runbook questions) on Lambda with Terraform, and present a cost and architecture review. |
+
+## Module 3 - DevSecOps, CI/CD and AI Operations (6 weeks)
+
+### Week 9
 
 Introduces DevOps and DevSecOps culture, then automates testing of code and infrastructure on every pull request.
 
@@ -99,7 +109,7 @@ Introduces DevOps and DevSecOps culture, then automates testing of code and infr
 | 3.2 | Continuous Integration | Builds GitHub Actions workflows (triggers, jobs, runners, matrices, caching and artifacts) that lint, test and validate code and Terraform on every pull request. |
 | 3.3 | Coaching: Team CI Pipeline | Groups add branch protection rules and a CI workflow to their team repository so every pull request is linted, tested and validated before merge. |
 
-### Week 9
+### Week 10
 
 Delivers infrastructure to AWS without stored keys, and packages applications as container images.
 
@@ -109,7 +119,7 @@ Delivers infrastructure to AWS without stored keys, and packages applications as
 | 3.5 | Containerisation | Builds and runs container images with Dockerfiles, multi-stage builds and Docker Compose, and pushes them to Amazon ECR from GitHub Actions. |
 | 3.6 | Coaching: Module 3 Assignment Kickoff | Groups containerise an application and build a pipeline that pushes its image to ECR and deploys their infrastructure through OIDC with an approval gate. |
 
-### Week 10
+### Week 11
 
 Secures the software supply chain by scanning code, dependencies, secrets, infrastructure and images inside the pipeline.
 
@@ -119,7 +129,7 @@ Secures the software supply chain by scanning code, dependencies, secrets, infra
 | 3.8 | Infrastructure and Container Security | Scans Terraform with Checkov and container images with Trivy and ECR scanning, then generates SBOMs and signs images to secure the supply chain. |
 | 3.9 | Coaching: Securing the Pipeline | Groups add code, dependency, secret, Terraform and image scanning to their pipeline, fix the findings, and agree which ones block a merge. |
 
-### Week 11
+### Week 12
 
 Protects running workloads on AWS: guardrails as policy as code, web application firewalls, and detecting threats across the account.
 
@@ -129,19 +139,29 @@ Protects running workloads on AWS: guardrails as policy as code, web application
 | 3.11 | Threat Protection and Detection | Shields applications with AWS WAF rules and rate limiting, then enables GuardDuty, Inspector and Security Hub and routes their findings through EventBridge. |
 | 3.12 | Coaching: Guardrails and Detection | Groups add policy checks to their pipeline, put a web application firewall in front of their application, and route security findings to their team. |
 
-### Week 12
+### Week 13
 
-Brings AI into delivery and operations, using AI to review changes and triage findings, then closes the module with the team DevSecOps assignment.
+Learns to see and respond to what is happening in production: observability with AWS-native monitoring and audit, then running incidents and learning from them.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 3.13 | AI in the Delivery Pipeline | Runs AI agents inside GitHub Actions to review pull requests, summarise Terraform plans and explain scan findings, with guardrails so AI suggests but humans approve. |
-| 3.14 | Introduction to AI Operations | Explains AIOps (noise reduction, event correlation, anomaly detection) and builds a responder that triages Security Hub findings and failed pipeline runs with Bedrock and remediates low-risk issues through EventBridge and Lambda. |
-| 3.15 | Coaching: Module 3 Assignment | Groups finish and demonstrate a secure pipeline for their application: tests, scans, a signed image, policy checks, AI review and an OIDC deploy behind approval gates. |
+| 3.13 | Observability and Cloud Monitoring | Explains metrics, logs and traces, the four golden signals and the RED and USE methods, then builds CloudWatch alarms, dashboards and Logs Insights queries in Terraform and audits account activity with CloudTrail. |
+| 3.14 | Incident Management and Postmortems | Runs incidents with on-call rotations, incident roles, runbooks and status updates, then writes blameless postmortems that feed back into the backlog. |
+| 3.15 | Coaching: Monitoring and Incident Response | Groups add dashboards, alarms and log queries for their application and pipeline, write runbooks, then run a mock incident and a blameless postmortem. |
 
-## Module 4 - Container Orchestration and Platform Engineering (5 weeks)
+### Week 14
 
-### Week 13
+Brings AI into delivery and operations, using AI to review changes and triage alerts and findings, then closes the module with the team DevSecOps assignment.
+
+| Unit | Lesson | Summary |
+| ---- | ------ | ------- |
+| 3.16 | AI in the Delivery Pipeline | Runs AI agents inside GitHub Actions to review pull requests, summarise Terraform plans and explain scan findings, with guardrails so AI suggests but humans approve. |
+| 3.17 | AI Operations | Explains AIOps (noise reduction, event correlation, anomaly detection), turns on CloudWatch anomaly detection, and builds a Bedrock responder that triages alarms, Security Hub findings and failed pipeline runs, reads logs and runbooks through MCP, and remediates low-risk issues through EventBridge and Lambda with humans approving every action. |
+| 3.18 | Coaching: Module 3 Assignment | Groups finish and demonstrate a secure, observable delivery pipeline for their application: tests, scans, a signed image, policy checks, AI review, an OIDC deploy behind approval gates, and monitoring with AI-assisted alert triage. |
+
+## Module 4 - Container Orchestration and Platform Engineering (6 weeks)
+
+### Week 15
 
 Introduces the Kubernetes model and the workloads the rest of the module builds on, working on a local cluster.
 
@@ -151,7 +171,7 @@ Introduces the Kubernetes model and the workloads the rest of the module builds 
 | 4.2 | Kubernetes Workloads and Troubleshooting | Runs Jobs, CronJobs, DaemonSets and StatefulSets, keeps pods healthy with probes and rolling updates, and debugs failing pods with kubectl logs, describe and exec. |
 | 4.3 | Coaching: Application on Kubernetes | Groups write Kubernetes manifests for their containerised application, run it on a local cluster, and practise troubleshooting broken deployments. |
 
-### Week 14
+### Week 16
 
 Moves Kubernetes onto AWS with a managed cluster and exposes services to the internet.
 
@@ -161,7 +181,7 @@ Moves Kubernetes onto AWS with a managed cluster and exposes services to the int
 | 4.5 | Kubernetes Networking and Ingress | Exposes workloads with Services and Ingress through the AWS Load Balancer Controller, with ExternalDNS records and TLS from cert-manager. |
 | 4.6 | Coaching: Module 4 Assignment Kickoff | Groups provision a team EKS cluster with Terraform through their pipeline and expose their application over HTTPS. |
 
-### Week 15
+### Week 17
 
 Manages configuration, secrets and storage, then packages workloads for repeatable deployment across environments.
 
@@ -171,7 +191,7 @@ Manages configuration, secrets and storage, then packages workloads for repeatab
 | 4.8 | Application Packaging | Installs, upgrades and rolls back Helm releases, writes a custom chart, and layers environment overrides with Kustomize. |
 | 4.9 | Coaching: Packaging the Application | Groups package their application as a Helm chart with external secrets and persistent storage, with separate settings for each environment. |
 
-### Week 16
+### Week 18
 
 Deploys workloads the GitOps way and prepares clusters to be shared safely by many teams.
 
@@ -181,64 +201,44 @@ Deploys workloads the GitOps way and prepares clusters to be shared safely by ma
 | 4.11 | Scaling and Multi-Tenancy | Sets resource requests and limits, scales pods with the Horizontal Pod Autoscaler and nodes with Karpenter, and isolates teams with namespaces, RBAC, quotas and network policies. |
 | 4.12 | Coaching: GitOps Delivery | Groups move their deployments to Argo CD so every change ships through Git, and set up autoscaling and team isolation on their cluster. |
 
-### Week 17
+### Week 19
+
+Makes the cluster observable and reliable: a Kubernetes stack for metrics, logs and traces, then service level objectives and the alerts that protect them.
+
+| Unit | Lesson | Summary |
+| ---- | ------ | ------- |
+| 4.13 | Kubernetes Observability | Installs Prometheus and Grafana on EKS with Helm, writes PromQL queries and dashboards, collects container logs with Grafana Loki, and instruments a service with OpenTelemetry to follow requests across services in Grafana Tempo. |
+| 4.14 | Site Reliability Engineering | Covers SRE principles, toil, SLIs, SLOs, SLAs and error budgets, then writes burn-rate alerts from SLOs routed through Alertmanager, alerting on symptoms users feel rather than causes. |
+| 4.15 | Coaching: Observability and SLOs | Groups add metrics, logs, traces and dashboards to their cluster, set SLOs for their application, and alert on error-budget burn. |
+
+### Week 20
 
 Turns the module's tools into a platform: platform-as-a-product thinking, a developer portal with golden paths, and self-service infrastructure with guardrails.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 4.13 | Internal Developer Platforms | Explains platform engineering, platform as a product, golden paths and team topologies, and sets up Backstage with a software catalog and a template that scaffolds a new service. |
-| 4.14 | Self-Service Infrastructure and Guardrails | Lets developers request cloud resources through Kubernetes with Crossplane, and enforces platform rules with Kyverno admission policies. |
-| 4.15 | Coaching: Module 4 Assignment | Groups finish and demonstrate a small internal platform: a golden-path template that scaffolds a service and ships it to EKS through GitOps within policy guardrails. |
+| 4.16 | Internal Developer Platforms | Explains platform engineering, platform as a product, golden paths and team topologies, and sets up Backstage with a software catalog and a template that scaffolds a new service. |
+| 4.17 | Self-Service Infrastructure and Guardrails | Lets developers request cloud resources through Kubernetes with Crossplane, and enforces platform rules with Kyverno admission policies. |
+| 4.18 | Coaching: Module 4 Assignment | Groups finish and demonstrate a small internal platform: a golden-path template that scaffolds a service with dashboards and SLOs built in, and ships it to EKS through GitOps within policy guardrails. |
 
-## Module 5 - Site Reliability Engineering and Capstone (5 weeks)
-
-### Week 18
-
-Introduces SRE and the language of reliability, then the foundations of observability and AWS-native monitoring. Teams scope their capstone project.
-
-| Unit | Lesson | Summary |
-| ---- | ------ | ------- |
-| 5.1 | Introduction to Site Reliability Engineering | Covers SRE principles, toil, SLIs, SLOs, SLAs and error budgets, and has teams define SLOs for a service they built earlier. |
-| 5.2 | Observability and Cloud Monitoring | Explains metrics, logs and traces, the four golden signals and the RED and USE methods, then builds CloudWatch alarms and dashboards in Terraform and audits activity with CloudTrail. |
-| 5.3 | Coaching: Capstone Kickoff | Groups scope their capstone project, record architecture decisions, set SLOs for their services, and plan the work in their team repository. |
-
-### Week 19
-
-Builds a Kubernetes observability stack for metrics, logs and traces.
-
-| Unit | Lesson | Summary |
-| ---- | ------ | ------- |
-| 5.4 | Metrics and Dashboards | Installs Prometheus and Grafana on EKS with Helm, scrapes workloads, writes PromQL queries and builds dashboards. |
-| 5.5 | Logging and Distributed Tracing | Collects and queries container logs with Grafana Loki, and instruments a service with OpenTelemetry to follow requests across services in Grafana Tempo. |
-| 5.6 | Coaching: Capstone Observability | Groups add metrics, logs, traces and dashboards for their capstone services. |
-
-### Week 20
-
-Responds to failure: alerting on what users feel, and running incidents and postmortems.
-
-| Unit | Lesson | Summary |
-| ---- | ------ | ------- |
-| 5.7 | SLO-Based Alerting | Writes burn-rate alerts from SLOs, routes them with Alertmanager, and reduces alert fatigue by alerting on symptoms rather than causes. |
-| 5.8 | Incident Management and Postmortems | Runs incidents with on-call rotations, incident roles, runbooks and status updates, then writes blameless postmortems. |
-| 5.9 | Coaching: Capstone Alerting and Runbooks | Groups add SLO-based alerts and runbooks to their capstone, then run a mock incident and write a postmortem. |
+## Module 5 - Solutions Architecture and Capstone Project (2 weeks)
 
 ### Week 21
 
-Tests resilience on purpose and prepares for real disasters, then reviews each team's capstone before the final week.
+Steps back to the architect's view: turning requirements into a design and weighing its trade-offs, then designing for failure with resilience testing and disaster recovery. Teams review their capstone with instructors.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 5.10 | Resilience Testing | Designs chaos experiments with AWS Fault Injection Service and load-tests services with k6 to find bottlenecks, check autoscaling and plan capacity against SLOs and cost. |
-| 5.11 | Backup and Disaster Recovery | Backs up clusters and data with Velero and AWS Backup, compares multi-region recovery strategies, and runs a restore drill against RTO and RPO targets. |
-| 5.12 | Capstone Project Review and Consultation | Groups review their capstone with instructors, run a game day against their own services, and agree what to finish before the presentation. |
+| 5.1 | Solutions Architecture and Design Trade-offs | Turns business and non-functional requirements into a cloud design, weighs trade-offs across the six Well-Architected pillars (cost against resilience, managed against self-run, serverless against Kubernetes), and records choices as architecture decision records. |
+| 5.2 | Resilience and Disaster Recovery | Compares backup and restore, pilot light, warm standby and multi-region active-active against RTO, RPO and cost, backs up clusters and data with Velero and AWS Backup, and tests assumptions with AWS Fault Injection Service chaos experiments and k6 load tests. |
+| 5.3 | Capstone Project Review and Consultation | Groups review their capstone architecture and progress with instructors, run a game day against their own services, and agree what to finish before the presentation. |
 
 ### Week 22
 
-Brings AI into day-to-day operations, checks systems against a production readiness review, and closes the course with capstone presentations.
+Scales designs to the whole organisation with multi-account foundations and migration planning, checks systems against a production readiness review, and closes the course with capstone presentations.
 
 | Unit | Lesson | Summary |
 | ---- | ------ | ------- |
-| 5.13 | AI-Assisted Operations | Uses CloudWatch anomaly detection and an AI agent that reads metrics, logs and runbooks through MCP to summarise alerts and suggest fixes, with humans approving every action. |
-| 5.14 | Production Readiness | Reviews a system against a production readiness checklist (Day 0, 1 and 2 operations, architecture decision records, tool choices) before it goes live. |
-| 5.15 | Capstone Project Presentation | Groups present and demonstrate their capstone project, covering architecture, delivery pipeline, platform, reliability and lessons learned. |
+| 5.4 | Multi-Account Architecture and Migration | Designs multi-account foundations with AWS Organizations, Control Tower and service control policies, and plans moving existing workloads to the cloud with the 7 Rs of migration. |
+| 5.5 | Production Readiness | Reviews a system against a production readiness checklist (Day 0, 1 and 2 operations, architecture decision records, tool choices) before it goes live. |
+| 5.6 | Capstone Project Presentation | Groups present and demonstrate their capstone project, covering architecture and trade-offs, delivery pipeline, platform, reliability and lessons learned. |

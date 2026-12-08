@@ -2,7 +2,8 @@
 type: Decision
 title: "Monitoring in Module 5"
 description: "CloudWatch and CloudTrail are taught with observability in the SRE module."
-status: stable
+status: deprecated
+superseded_by: reliability-in-modules-3-and-4.md
 tags: [observability, aws, modules]
 sources:
   - { id: pr-11, resource: https://github.com/ntu-sctp-engineering/course/pull/11 }

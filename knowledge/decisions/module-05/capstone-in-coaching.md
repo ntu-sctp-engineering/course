@@ -2,7 +2,8 @@
 type: Decision
 title: "Capstone in coaching sessions"
 description: "The capstone is built in Module 5's coaching sessions, ending in a review and a presentation."
-status: stable
+status: deprecated
+superseded_by: capstone-review-and-presentation.md
 tags: [capstone, coaching]
 sources:
   - { id: pr-16, resource: https://github.com/ntu-sctp-engineering/course/pull/16 }

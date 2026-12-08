@@ -20,4 +20,4 @@ WAF and threat detection were separate lessons.
 
 # Consequences
 
-- 3.14 builds on these findings for AI triage.
+- 3.17 builds on these findings for AI triage.

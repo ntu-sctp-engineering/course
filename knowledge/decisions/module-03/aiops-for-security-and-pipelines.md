@@ -2,7 +2,8 @@
 type: Decision
 title: "AIOps for security findings and pipelines"
 description: "Module 3's AIOps lesson triages security findings and failed pipeline runs; metrics-based AIOps is in Module 5."
-status: stable
+status: deprecated
+superseded_by: ai-operations-lesson.md
 tags: [ai, aiops]
 sources:
   - { id: pr-14, resource: https://github.com/ntu-sctp-engineering/course/pull/14 }

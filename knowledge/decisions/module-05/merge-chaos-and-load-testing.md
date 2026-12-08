@@ -2,7 +2,8 @@
 type: Decision
 title: "Merge chaos and load testing"
 description: "Chaos engineering and load testing are one lesson (5.10)."
-status: stable
+status: deprecated
+superseded_by: merge-resilience-testing-and-dr.md
 tags: [reliability, testing]
 sources:
   - { id: pr-16, resource: https://github.com/ntu-sctp-engineering/course/pull/16 }
