@@ -2,7 +2,8 @@
 type: Decision
 title: "Merge logging and tracing"
 description: "Loki logging and OpenTelemetry tracing are one lesson (5.5)."
-status: stable
+status: deprecated
+superseded_by: ../module-04/kubernetes-observability-lesson.md
 tags: [observability, opentelemetry]
 sources:
   - { id: pr-16, resource: https://github.com/ntu-sctp-engineering/course/pull/16 }

@@ -2,7 +2,8 @@
 type: Decision
 title: "Cost in the architecture lesson"
 description: "Cloud cost is taught in Cloud Architecture and Resilience and the Module 2 assignment review, not as a lesson of its own."
-status: stable
+status: deprecated
+superseded_by: cost-management-lesson.md
 tags: [cost, architecture]
 sources:
   - { id: pr-16, resource: https://github.com/ntu-sctp-engineering/course/pull/16 }

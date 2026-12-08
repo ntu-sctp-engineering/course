@@ -16,7 +16,7 @@ The Cloud Engineering course interleaved unnumbered CO coaching sessions with le
 
 # Decision
 
-The third lesson of every week is a coaching session. It has a unit number like any lesson (for example 1.3, 1.6) and a title that starts with `Coaching:`. Coaching is hands-on group work: teams collaborate through Git (branches, pull requests, reviews) and build the module assignment step by step. In Module 5, coaching carries the capstone; its last two sessions are 5.12 Capstone Project Review and Consultation and 5.15 Capstone Project Presentation, which keep their own titles.
+The third lesson of every week is a coaching session. It has a unit number like any lesson (for example 1.3, 1.6) and a title that starts with `Coaching:`. Coaching is hands-on group work: teams collaborate through Git (branches, pull requests, reviews) and build the module assignment step by step. In Module 5, coaching carries the capstone; its two sessions are 5.3 Capstone Project Review and Consultation and 5.6 Capstone Project Presentation, which keep their own titles.
 
 # Consequences
 

@@ -13,12 +13,12 @@ generated: { by: "agent:claude-code", at: "2026-11-30" }
 
 # Context
 
-Agents appear in Modules 2, 3 and 5, reviewing pull requests, triaging findings and summarising alerts.
+Agents appear in Modules 2 and 3, reviewing pull requests, triaging findings and summarising alerts.
 
 # Decision
 
-Lessons that put AI into the delivery pipeline or operations keep a human approval step: AI reviews and suggests, and only low-risk remediation runs automatically. Guardrails (least-privilege tools, Bedrock Guardrails, human approval) are taught in 2.14 before agents are used in pipelines.
+Lessons that put AI into the delivery pipeline or operations keep a human approval step: AI reviews and suggests, and only low-risk remediation runs automatically. Guardrails (least-privilege tools, Bedrock Guardrails, human approval) are taught in 2.16 before agents are used in pipelines.
 
 # Consequences
 
-- Applies to 2.14, 3.13, 3.14 and 5.13.
+- Applies to 2.16, 3.16 and 3.17.

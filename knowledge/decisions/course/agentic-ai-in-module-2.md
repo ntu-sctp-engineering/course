@@ -16,9 +16,9 @@ The seven-module plan had a separate Module 3 Agentic Workflows. Teaching AI apa
 
 # Decision
 
-The old Agentic Workflows module is folded into Module 2, Building Cloud Infrastructure with AI: generative AI for engineers (2.4), AI-assisted infrastructure coding (2.5), MCP (2.11), building agents (2.13) and guardrails and evaluation (2.14).
+The old Agentic Workflows module is folded into Module 2, Building Cloud Infrastructure with AI: generative AI for engineers (2.4), AI-assisted infrastructure coding (2.5), MCP (2.11), building agents (2.13), retrieval-augmented generation (2.14) and guardrails and evaluation (2.16).
 
 # Consequences
 
 - Students use AI coding agents on their Terraform from week 4.
-- Later modules build on these skills: AI in the pipeline (3.13), AIOps (3.14) and AI-assisted operations (5.13).
+- Later modules build on these skills: AI in the pipeline (3.16) and AI operations (3.17).

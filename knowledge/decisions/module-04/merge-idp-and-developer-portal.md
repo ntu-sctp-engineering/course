@@ -1,7 +1,7 @@
 ---
 type: Decision
 title: "Merge platform engineering intro and developer portal"
-description: "Introduction to platform engineering and the developer portal are one lesson (4.13)."
+description: "Introduction to platform engineering and the developer portal are one lesson (4.16)."
 status: stable
 tags: [platform-engineering, backstage]
 sources:
@@ -16,8 +16,8 @@ Introduction to Platform Engineering and Developer Portal were separate lessons.
 
 # Decision
 
-4.13 Internal Developer Platforms covers platform as a product, golden paths and team topologies, then sets up Backstage with a catalog and a template.
+4.16 Internal Developer Platforms covers platform as a product, golden paths and team topologies, then sets up Backstage with a catalog and a template.
 
 # Consequences
 
-- Self-service infrastructure and policy guardrails follow in 4.14.
+- Self-service infrastructure and policy guardrails follow in 4.17.

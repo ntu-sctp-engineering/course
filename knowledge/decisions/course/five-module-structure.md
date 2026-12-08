@@ -2,7 +2,8 @@
 type: Decision
 title: "Five modules over 22 weeks"
 description: "The course runs five modules over 22 weeks, with two taught lessons and one coaching session each week."
-status: stable
+status: deprecated
+superseded_by: six-week-modules.md
 tags: [structure, modules]
 sources:
   - { id: pr-16, resource: https://github.com/ntu-sctp-engineering/course/pull/16 }
